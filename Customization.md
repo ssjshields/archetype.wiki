@@ -17,6 +17,9 @@ The Choose your Colors file is both the most simple and most used of the three f
 The main theme colors are the windows you will most interact with while playing Pokemmo.
 Want to change your windows background color? This is the place to do that.
 
+Here is a reference image to help with the key ones:
+<img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
+
 ### Main Color 
 
 This is the color that will bring your archetype theme to life. In default it is the classic archetype blue found throughout the theme.
