@@ -274,6 +274,7 @@ Change the sprite_atlas= path
 &nbsp;
 
 ```sprite_atlas="icons/sharp_outlined/main.atlas"```
+
 <img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/c2d82f35-1022-4e8f-8581-6be2c8c67cc4" />
 
 
