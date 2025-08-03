@@ -139,7 +139,17 @@ Changes the color of the X + - Icons for the counter.
 
 This is the edge color of the counter. Same as the regular main color you want this to be where your color is found. That archetype blue is the default but feel free to tweak at will.
 
-### Coutner Sub
+### Counter Sub Color
+
+Counter Sub Color is once again a color where we cannot stress this enough... **CONTRAST IS KING** so please don't forget to keep that Counter Font high contrast.
+
+### Counter Font
+
+We wont bore you by saying it again, but just remember tweak this to change the font color ONLY for the encounter counter.
+
+### Counter Font Border
+
+Tweaks the border Color of the font.
 
 
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
