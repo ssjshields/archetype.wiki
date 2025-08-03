@@ -7,4 +7,4 @@
 ### How can I report a bug?
 > Attach a screenshot and the `console.log` found at `PokeMMO\log`, upload at https://github.com/ssjshields/archetype/issues
 
-> Alternatively, upload at the Archetype [Discord](https://discord.com/invite/rYg7ntqQRY) or [PokeMMO forum post](https://forums.pokemmo.com/index.php?/topic/149494-archetype)
+> Alternatively, upload at the [Archetype Discord](https://discord.com/invite/rYg7ntqQRY) or [PokeMMO forum post](https://forums.pokemmo.com/index.php?/topic/149494-archetype)
