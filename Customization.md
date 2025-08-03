@@ -39,7 +39,108 @@ Those small light accents around the theme? That's this color right here. As wit
 
 Here we have the primary color of the font. White works wonders, but if you want to swap your theme to a lighter color this should be swapped for a high contrast color as mentioned earlier. Here, Contrast is King.
 
-###
+### Font Sub Color
+
+This color determines the font color when it is placed over the themes sub color, once again, keep it high contrast.
+
+### Font Button Color
+
+The color of the font on buttons, it may sound like a broken record, but for those in the back **contrast is king!!**
+
+### Font Disabled Color
+
+Mostly used on icons but as the name suggests used for disabled things, notably that little clear button on the gtl.
+
+### HP High Color
+
+Used in place of the Green HP range.
+
+### HP Mid Color
+
+Used in place of the Yellow HP range.
+
+### HP Low Color
+
+Used in place of Red HP range.
+
+### XP Color
+
+This changes the color of the XP Bar.
+
+### Friendship Color
+
+This changes the color of the Friendship bar.
+
+### Icon Color
+
+This changes the color of those small icons found throughout the theme.
+
+## Berry Watering Colors
+
+These colors are only used in berries. No berries? No Problem. Just skip this section.
+
+### Water Background
+
+Background of the popup after planting a berry.
+
+### Water Warning
+
+Water Warning changes the color of the warning when you haven't watered your plant in a while.
+
+### Berry Progress
+
+Changes the bar that shoes the progress of a berry.
+
+### Berry Progress Warning
+
+This is the color of the warning on the berry progress.
+
+### Berry Progress Disabled
+
+This changes the Disabled color for the berry progress.
+
+## Unova Login Screen
+
+This allows for customization of the default login screen of the Archetype Theme.
+
+### Reshiram Color
+
+This changes the main color on the default login screen for Reshiram.
+
+### Reshiram Aura 
+
+This Changes the color of the aura behind Reshiram on the login Screen.
+
+### Zekrom Color
+
+This changes the main color on the default login screen for Zekrom.
+
+### Zekrom Aura
+
+This Changes the color of the aura behind Zekrom on the login Screen.
+
+## Encounter Tracker Colors
+
+These are the colors of your encounter counter, so be sure to chose wisely.
+
+### Counter Ball Color
+
+Changes the color of the inside of the pokeball icon in the theme. Change this to the Counter Main Color to hide the icon.
+
+### Counter Ball Outline
+
+Changes the color of the outline of the pokeball icon in the theme. Change this to the Counter Main Color to hide the icon.
+
+### Count Min Max Button Color
+
+Changes the color of the X + - Icons for the counter.
+
+### Counter Main Color
+
+This is the edge color of the counter. Same as the regular main color you want this to be where your color is found. That archetype blue is the default but feel free to tweak at will.
+
+### Coutner Sub
+
 
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
 
