@@ -24,7 +24,14 @@ When changing this value remember that it is the life of your theme and the prim
 
 ### Sub Color
 
+This color is the prominent backdrop to many of the windows in the game,
+With that being said it is once again **HIGHLY** advised to not change this value to something without contrast to the font, as this may result in confusing moments where you cannot read text on your screen. Please remember to chose a properly contrasting color and to test multiple windows to ensure your changes work well for you in all windows.
 
+### Button Color
+
+This is the color of buttons in game, simply put, don't make this the same as any background color. As you can probably guess this will result in the button being less than visible and that is not fun, for us, or for you.
+
+### Accent Color
 
 
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
