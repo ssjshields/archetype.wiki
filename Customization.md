@@ -1,7 +1,7 @@
 Archetype is a unique compared to other themes- you can tweak the majority of the UI to your liking.
 
 > [!TIP]
-These files can be opened with any text editor- additional instructions are commented inside the files
+These files can be opened with any text editor- additional instructions are commented inside these files.
 
 # Choose Your Colors
 
@@ -247,8 +247,13 @@ This allows you to swap between different Encounter Tracker options.
 &nbsp;
 
 # Custom Icons (Sprite Atlas)
-custom moveset, monster type, system icons, etc.
+Custom move set, monster type, system icons, etc.
 
+
+<details>
+<summary>Click here to preview Archetype's custom icon sets (from Revision 
+test
+</details>
 
 info.xml
 
