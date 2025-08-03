@@ -155,8 +155,6 @@ We wont bore you by saying it again, but just remember tweak this to change the 
 Tweaks the border Color of the font.
 
 
-<img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
-
 # Choose your Look
 
 The choose your look file allows you to simply change a few things around with the theme as a whole.
