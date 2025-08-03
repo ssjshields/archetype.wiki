@@ -8,3 +8,18 @@ placeholder
 
 # Choose your Counter
 placeholder
+
+# Custom icons (Sprite Atlas)
+info.xml
+
+change  sprite_atlas= path
+
+sprite_atlas options
+
+```sprite_atlas="icons/sharp/main.atlas"```
+
+```sprite_atlas="icons/round/main.atlas"```
+
+```sprite_atlas="icons/sharp_outlined/main.atlas"```
+
+```sprite_atlas="icons/round_outlined/main.atlas"```
