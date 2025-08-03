@@ -249,10 +249,16 @@ This allows you to swap between different Encounter Tracker options.
 # Custom Icons (Sprite Atlas)
 Custom move set, monster type, system icons, etc.
 
-
 <details>
-<summary>Click here to preview Archetype's custom icon sets (from Revision 
-test
+ <summary>Click here to preview Archetype's custom icon sets </summary>
+
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/7860c3f4-09f6-48d7-8b59-339642a1f6e1" />
+
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/a227eb64-3995-4af9-8eb2-b825a414d74a" />
+
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/5ce0fc31-e8a2-41f6-8609-19b71eb6a310" />
+
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/c2d82f35-1022-4e8f-8581-6be2c8c67cc4" />
 </details>
 
 info.xml
