@@ -158,13 +158,32 @@ Tweaks the border Color of the font.
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
 
 # Choose your Look
-placeholder
+
+The choose your look file allows you to simply change a few things around with the theme as a whole.
+
+## Login Screen Background
+
+Allows you to swap between login screens to customize your archetype experience.
+
+## Cursor
+
+Allows you to chose between 4 mouse cursors.
+
+## Theme Shape 
+
+Allows you to toggle between rounded and sharp edges on the theme.
+
+## Speech Bubbles
+
+Allows you to use different text bubbles in game other than the Archetype theme style.
 
 # Choose your Counter
-placeholder
+
+This Will allow you to swap between different counter options.
 
 # Custom Icons (Sprite Atlas)
 custom moveset, monster type, system icons, etc.
+
 
 info.xml
 
