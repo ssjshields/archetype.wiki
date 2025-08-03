@@ -4,7 +4,10 @@
 ### Why aren't my customization edits showing in-game?
 > Ensure that you are modifying the correct values, not the commented references
 
-### How can I report a bug?
-> Attach a screenshot and the `console.log` found at `PokeMMO\log`, upload at https://github.com/ssjshields/archetype/issues
+### Are custom strings supported?
+> Yes, but depending on the edits they make, portions of your UI may become distorted or offset.
 
-> Alternatively, upload at the [Archetype Discord](https://discord.com/invite/rYg7ntqQRY) or [PokeMMO forum post](https://forums.pokemmo.com/index.php?/topic/149494-archetype)
+### How can I report a bug?
+> [Create a new Issue](https://github.com/ssjshields/archetype/issues), attach a screenshot and the `console.log` found at `PokeMMO\log` 
+
+> Alternatively, forward the aforementioned information to the [Archetype Discord](https://discord.com/invite/rYg7ntqQRY) or [PokeMMO forum post](https://forums.pokemmo.com/index.php?/topic/149494-archetype)
