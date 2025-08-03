@@ -1,6 +1,8 @@
 # Choose your Colors
 placeholder
 
+<img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
+
 # Choose your Look
 placeholder
 
