@@ -1,8 +1,6 @@
 
-
-
 <p align="center">
-  <img src="https://github.com/ssjshields/archetype-counter/blob/main/.github/images/main_logo.png">
+  <img src="https://github.com/user-attachments/assets/1d2b9fef-4edb-4148-aaf7-995b9a357509"/>
 </p>
 
 <p align="center">
