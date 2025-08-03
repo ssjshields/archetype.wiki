@@ -9,7 +9,7 @@ These files can be opened with any text editor- additional instructions are comm
 
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
 
-# Main Theme
+## Main Theme
 
 ### Main Color 
 
@@ -98,7 +98,7 @@ This changes the color of all the icons in the top left of windows and on the ma
 
 &nbsp;
 
-# Berry Watering Colors
+## Berry Watering Colors
 
 These colors are used in the Berry Watering progress bar.
 
@@ -134,7 +134,7 @@ This changes the Disabled color for the berry progress.
 
 &nbsp;
 
-# Unova Login Screen
+## Unova Login Screen
 
 This allows for customization of the login screen background.
 
@@ -164,7 +164,7 @@ This Changes the color of the aura behind Zekrom on the Unova login Screen.
 
 &nbsp;
 
-# Encounter Tracker Colors
+## Encounter Tracker Colors
 
 These are the colors of your encounter counter, so be sure to chose wisely.
 
@@ -249,28 +249,35 @@ This allows you to swap between different Encounter Tracker options.
 # Custom Icons (Sprite Atlas)
 Custom move set, monster type, system icons, etc.
 
-<details>
- <summary>Click here to preview Archetype's custom icon sets </summary>
+Modify in the theme's info.xml file. https://github.com/ssjshields/archetype/blob/beta-july25-enc/info.xml
 
-<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/7860c3f4-09f6-48d7-8b59-339642a1f6e1" />
-
-<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/a227eb64-3995-4af9-8eb2-b825a414d74a" />
-
-<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/5ce0fc31-e8a2-41f6-8609-19b71eb6a310" />
-
-<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/c2d82f35-1022-4e8f-8581-6be2c8c67cc4" />
-</details>
-
-info.xml
-
-change  sprite_atlas= path
-
-sprite_atlas options
-
-```sprite_atlas="icons/sharp/main.atlas"```
+Change the sprite_atlas= path
 
 ```sprite_atlas="icons/round/main.atlas"```
 
-```sprite_atlas="icons/sharp_outlined/main.atlas"```
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/a227eb64-3995-4af9-8eb2-b825a414d74a" />
+
+&nbsp;
 
 ```sprite_atlas="icons/round_outlined/main.atlas"```
+
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/5ce0fc31-e8a2-41f6-8609-19b71eb6a310" />
+
+&nbsp;
+
+```sprite_atlas="icons/sharp/main.atlas"```
+
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/7860c3f4-09f6-48d7-8b59-339642a1f6e1" />
+
+&nbsp;
+
+```sprite_atlas="icons/sharp_outlined/main.atlas"```
+<img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/c2d82f35-1022-4e8f-8581-6be2c8c67cc4" />
+
+
+
+
+
+
+
+
