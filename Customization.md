@@ -10,7 +10,7 @@ placeholder
 placeholder
 
 # Custom Icons (Sprite Atlas)
-custom moveset, type, system icons, etc.
+custom moveset, monster type, system icons, etc.
 
 info.xml
 
