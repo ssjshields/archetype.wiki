@@ -4,7 +4,9 @@ So, you want to customize the Archetype Theme to make it your very own? Good.
 Lucky for you we have made this as easy as possible.
 
 In the latest update to the Archetype Theme, customization has been broken down into **Three** simple categories.
-This guide aims to break down the many options offered by archetype into a simple and digestible format, With that lets begin with...
+This guide aims to break down the many options offered by archetype into a simple and digestible format,
+
+ With that said, lets begin with...
 
 # Choose your Colors
 placeholder
