@@ -3,7 +3,7 @@ Archetype is a unique compared to other themes- you can tweak the majority of th
 > [!TIP]
 These files can be opened with any text editor- additional instructions are commented inside the files
 
-# Choose your Colors
+# Choose Your Colors
 
 `CHOOSE_YOUR_COLORS.xml` - Modify hex color values to personalize your theme
 
@@ -240,7 +240,7 @@ Allows you to use different text bubbles in game other than the Archetype theme 
 
 &nbsp;
 
-# Choose your Counter
+# Choose Your Counter
 
 This allows you to swap between different Encounter Tracker options.
 
