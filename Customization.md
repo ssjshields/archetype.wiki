@@ -9,7 +9,7 @@ These files can be opened with any text editor- additional instructions are comm
 
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
 
-## Main Theme
+# Main Theme
 
 ### Main Color 
 
@@ -98,7 +98,7 @@ This changes the color of all the icons in the top left of windows and on the ma
 
 &nbsp;
 
-## Berry Watering Colors
+# Berry Watering Colors
 
 These colors are used in the Berry Watering progress bar.
 
@@ -134,15 +134,15 @@ This changes the Disabled color for the berry progress.
 
 &nbsp;
 
-## Unova Login Screen
+# Unova Login Screen
 
-This allows for customization of the default login screen of the Archetype Theme.
+This allows for customization of the login screen background.
 
 &nbsp;
 
 ### Reshiram Color
 
-This changes the main color on the default login screen for Reshiram.
+This changes the main color on the Unova login screen for Reshiram.
 
 &nbsp;
 
@@ -164,7 +164,7 @@ This Changes the color of the aura behind Zekrom on the Unova login Screen.
 
 &nbsp;
 
-## Encounter Tracker Colors
+# Encounter Tracker Colors
 
 These are the colors of your encounter counter, so be sure to chose wisely.
 
@@ -220,21 +220,31 @@ The choose your look file allows you to simply change a few things around with t
 
 Allows you to swap between login screens to customize your archetype experience.
 
+&nbsp;
+
 ## Cursor
 
 Allows you to chose between 4 mouse cursors.
+
+&nbsp;
 
 ## Theme Shape 
 
 Allows you to toggle between rounded and sharp edges on the theme.
 
+&nbsp;
+
 ## Speech Bubbles
 
 Allows you to use different text bubbles in game other than the Archetype theme style.
 
+&nbsp;
+
 # Choose your Counter
 
-This Will allow you to swap between different counter options.
+This allows you to swap between different Encounter Tracker options.
+
+&nbsp;
 
 # Custom Icons (Sprite Atlas)
 custom moveset, monster type, system icons, etc.
