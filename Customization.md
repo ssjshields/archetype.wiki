@@ -214,7 +214,9 @@ Tweaks the border Color of the font.
 
 # Choose your Look
 
-The choose your look file allows you to simply change a few things around with the theme as a whole.
+`CHOOSE_YOUR_LOOK.xml` - Modify simple conditional flags to personalize your theme, such as different Login backgrounds, Window styles and Cursors
+
+&nbsp;
 
 ## Login Screen Background
 
