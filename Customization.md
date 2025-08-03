@@ -9,7 +9,9 @@ placeholder
 # Choose your Counter
 placeholder
 
-# Custom icons (Sprite Atlas)
+# Custom Icons (Sprite Atlas)
+custom moveset, type, system icons, etc.
+
 info.xml
 
 change  sprite_atlas= path
