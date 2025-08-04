@@ -180,7 +180,6 @@ The colors utilized for all parts of the in-game Encounter Tracker.
 You must have beaten the Elite Four in one single region at least once to unlock the Encounter Tracker.
 
 &nbsp;
-
 ### Counter Ball Color
 
 The color of the inner portion of the ball icon on the encounter tracker window.
@@ -225,7 +224,11 @@ The stroke (outline) color of all the fonts used within the encounter tracker.
 
 # Choose your Look
 
-`CHOOSE_YOUR_LOOK.xml` - Modify simple conditional flags to personalize your theme, such as different Login backgrounds, Window styles and Cursors
+`CHOOSE_YOUR_LOOK.xml`
+
+Modify simple conditional flags to personalize your theme, such as different login screen backgrounds, window styles and cursors.
+
+<img width="678" height="297" alt="image" src="https://github.com/user-attachments/assets/47eb64ca-aa40-40d1-b44c-99611d991d7b" />
 
 &nbsp;
 
@@ -252,28 +255,34 @@ Choose between 4 mouse cursor styles.
 
 ## Theme Shape 
 
-Toggle between rounded and sharp window/button edges.
+Swap between rounded and sharp window/button edges.
 
 &nbsp;
 
 ## Speech Bubbles
 
-Allows you to use different text bubbles in game other than the Archetype theme style.
+Swap between different text bubble styles.
 
 &nbsp;
 
 # Choose Your Counter
+`CHOOSE_YOUR_COUNTER.xml`
 
 Swap between different Encounter Tracker styles.
+
+<img width="722" height="295" alt="image" src="https://github.com/user-attachments/assets/a54b52f8-5c5c-4dc7-a062-868bcc1c17f0" />
+
 
 &nbsp;
 
 # Custom Icons (Sprite Atlas)
-Custom move set, monster type, system icons, etc.
+`info.xml`
 
-Modify in the theme's info.xml file. https://github.com/ssjshields/archetype/blob/beta-july25-enc/info.xml
+Modify simple conditional flags to swap between different custom move sets, monster types, system icons, etc.
 
-Change the sprite_atlas= path
+<img width="648" height="291" alt="image" src="https://github.com/user-attachments/assets/f0aa6f1f-8dba-4470-858d-2514f322346d" />
+
+## Round
 
 ```sprite_atlas="icons/round/main.atlas"```
 
@@ -281,11 +290,15 @@ Change the sprite_atlas= path
 
 &nbsp;
 
+## Round Outlined
+
 ```sprite_atlas="icons/round_outlined/main.atlas"```
 
 <img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/5ce0fc31-e8a2-41f6-8609-19b71eb6a310" />
 
 &nbsp;
+
+## Sharp
 
 ```sprite_atlas="icons/sharp/main.atlas"```
 
@@ -293,14 +306,20 @@ Change the sprite_atlas= path
 
 &nbsp;
 
+## Sharp Outlined
+
 ```sprite_atlas="icons/sharp_outlined/main.atlas"```
 
 <img width="1024" height="512" alt="main" src="https://github.com/user-attachments/assets/c2d82f35-1022-4e8f-8581-6be2c8c67cc4" />
 
+&nbsp;
 
+## Default
 
+```sprite_atlas="icons/default/main.atlas"```
+The default PokeMMO move sets, monster types, system icons, etc.
 
-
+&nbsp;
 
 
 
