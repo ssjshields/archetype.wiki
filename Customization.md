@@ -108,6 +108,10 @@ The color of all the icons in the top left of windows and on the main hud bar.
 
 ## Berry Watering Colors
 
+The colors utilized for all parts of the Berry Watering progress bar.
+
+&nbsp;
+
 ### Water Background
 
 The background color of the Berry Watering progress bar.
@@ -140,7 +144,7 @@ The color of the unfilled Berry Watering progress bar sections.
 
 ## Unova Login Screen
 
-Modify all of the colors utilized for the Unova login background.
+The colors utilized for all parts of the Unova login background.
 
 &nbsp;
 
@@ -169,6 +173,12 @@ The color of the aura behind Zekrom on the Unova login background.
 &nbsp;
 
 # Encounter Tracker Colors
+
+The colors utilized for all parts of the in-game Encounter Tracker.
+
+> [!NOTE] 
+You must have beaten the Elite Four in one single region at least once to unlock the Encounter Tracker.
+&nbsp;
 
 ### Counter Ball Color
 
