@@ -6,7 +6,7 @@
 ### Why can't I see the theme in-game?
 > Ensure you followed the installation instructions exactly as they are listed.
 
-> Extracting using the right-click context menu may create an additional "parent" folder.
+> Extracting using the right-click context menu may create an additional "parent directory" folder.
 
 > Do not import the mod, it is not required and will fail.
 
