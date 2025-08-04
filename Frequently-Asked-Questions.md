@@ -15,6 +15,16 @@
 ### Why aren't my customization edits showing in-game?
 > Ensure that you are modifying the correct values, not the commented references.
 
+✅
+
+<img width="445" height="38" alt="image" src="https://github.com/user-attachments/assets/62ad8c14-a7c1-4b30-b481-04ba00d57843" />
+
+&nbsp;
+
+❌
+
+<img width="583" height="36" alt="image" src="https://github.com/user-attachments/assets/1964a29d-506b-45a0-afbc-b50aed4c5def" />
+
 &nbsp;
 
 ### Are custom strings supported?
