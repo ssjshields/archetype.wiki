@@ -1,4 +1,4 @@
-Archetype is a unique compared to other themes- you can tweak the majority of the UI to your liking.
+Archetype is unique compared to other themes- you can tweak the majority of the UI to your liking.
 
 > [!TIP]
 These files can be opened with any text editor- additional instructions are commented inside these files.
