@@ -98,25 +98,25 @@ The color of all the icons in the top left of windows and on the main hud bar.
 
 ## Berry Watering Colors
 
-These colors are used in the Berry Watering progress bar.
+The color of the Berry Watering progress bar.
 
 &nbsp;
 
 ### Water Background
 
-Background of the popup after planting a berry.
+The background color of the Berry Watering progress bar.
 
 &nbsp;
 
 ### Water Warning
 
-Water Warning changes the color of the warning when you haven't watered your plant in a while.
+The color of the warning when you haven't watered your plant in a while.
 
 &nbsp;
 
 ### Berry Progress
 
-Changes the bar that shoes the progress of a berry.
+The color of Berry Watering progression.
 
 &nbsp;
 
@@ -128,7 +128,7 @@ This is the color of the warning on the berry progress.
 
 ### Berry Progress Disabled
 
-This changes the Disabled color for the berry progress.
+The color of the unfilled Berry Watering progress bar sections.
 
 &nbsp;
 
