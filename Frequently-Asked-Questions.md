@@ -30,6 +30,8 @@
 ### Are custom strings supported?
 > Yes, but depending on the edits they make, portions of your UI may become distorted or offset.
 
+<img width="456" height="102" alt="image" src="https://github.com/user-attachments/assets/30a69657-034a-4254-942e-53ff83887d64" />
+
 &nbsp;
 
 ### How can I report a bug?
