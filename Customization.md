@@ -5,17 +5,21 @@ These files can be opened with any [text editor](https://notepad-plus-plus.org/d
 
 # Choose Your Colors
 
-<img width="675" height="301" alt="image" src="https://github.com/user-attachments/assets/ffdfb4cf-80e5-411a-86a3-60424bac08f9" />
-
 `CHOOSE_YOUR_COLORS.xml`
 
 Modify hex color values to personalize your theme.
+
+<img width="675" height="301" alt="image" src="https://github.com/user-attachments/assets/ffdfb4cf-80e5-411a-86a3-60424bac08f9" />
 
 &nbsp;
 
 ## Main Theme Colors
 
+The colors utilized across the entire UI.
+
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
+
+&nbsp;
 
 ### Main Color 
 
@@ -136,6 +140,10 @@ The color of the unfilled Berry Watering progress bar sections.
 
 ## Unova Login Screen
 
+Modify all of the colors utilized for the Unova login background.
+
+&nbsp;
+
 ### Reshiram Color
 
 The main color utilized for Reshiram on the Unova login background.
@@ -236,7 +244,7 @@ Allows you to use different text bubbles in game other than the Archetype theme 
 
 # Choose Your Counter
 
-This allows you to swap between different Encounter Tracker options.
+Swap between different Encounter Tracker styles.
 
 &nbsp;
 
