@@ -34,6 +34,11 @@
 
 &nbsp;
 
+<img width="386" height="236" alt="image" src="https://github.com/user-attachments/assets/35840967-eb0d-4bb7-a0e9-4a7318c4805c" />
+
+
+&nbsp;
+
 ### How can I report a bug?
 > [Create a new Issue](https://github.com/ssjshields/archetype/issues), attach a screenshot and the `console.log` found at `PokeMMO\log`.
 
