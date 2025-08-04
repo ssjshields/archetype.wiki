@@ -1,64 +1,62 @@
 Archetype is unique compared to other themes- you can tweak the majority of the UI to your liking.
 
 > [!TIP]
-These files can be opened with any text editor- additional instructions are commented inside these files.
+These files can be opened with any [text editor](https://notepad-plus-plus.org/downloads/)- additional instructions are commented inside these files.
 
 # Choose Your Colors
 
-`CHOOSE_YOUR_COLORS.xml` - Modify hex color values to personalize your theme
-
-<img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
+`CHOOSE_YOUR_COLORS.xml` - Modify hex color values to personalize your theme.
 
 ## Main Theme
 
+<img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
+
 ### Main Color 
 
-This is the color that will bring your archetype theme to life. In default it is the classic archetype blue found throughout the theme.
-When changing this value remember that it is the life of your theme and the primary color your eyes will gravitate towards!
+The color of window frames, accents, buttons on hover etc.
 
 &nbsp;
 
 ### Sub Color
 
-This color is the prominent backdrop to many of the windows in the game,
-With that being said it is once again **HIGHLY** advised to not change this value to something without contrast to the font, as this may result in confusing moments where you cannot read text on your screen. Please remember to chose a properly contrasting color and to test multiple windows to ensure your changes work well for you in all windows.
+The color of the inner portion of windows, backgrounds, etc.
 
 &nbsp;
 
 
 ### Button Color
 
-This is the color of buttons in game, simply put, don't make this the same as any background color. As you can probably guess this will result in the button being less than visible and that is not fun, for us, or for you.
+The color of buttons.
 
 &nbsp;
 
 ### Accent Color
 
-Those small light accents around the theme? That's this color right here. As with everything tweak this to your own liking. But as for what we here at Archetype would recommend, keep it close to those background colors and enjoy the little bit of life it adds.
+The color of button and label outlines, etc.
 
 &nbsp;
 
 ### Font Main Color
 
-Here we have the primary color of the font. White works wonders, but if you want to swap your theme to a lighter color this should be swapped for a high contrast color as mentioned earlier. Here, Contrast is King.
+The color of the fonts mainly utilized in window titles, hud elements and item descriptions, buttons on hover, etc.
 
 &nbsp;
 
 ### Font Sub Color
 
-This color determines the font color when it is placed over the themes sub color, once again, keep it high contrast.
+The color of fonts utilized for most content inside of windows, labels, the dex, trainer card, etc.
 
 &nbsp;
 
 ### Font Button Color
 
-The color of the font on buttons, it may sound like a broken record, but for those in the back **contrast is king!!**
+The color of the button fonts.
 
 &nbsp;
 
 ### Font Disabled Color
 
-Mostly used on icons but as the name suggests used for disabled things, notably that little clear button on the gtl.
+The color of buttons that are currently in use, navigational buttons, hot bar, attached money slider and mailing fees, etc.
 
 &nbsp;
 
@@ -82,19 +80,19 @@ Used in place of Red HP range.
 
 ### XP Color
 
-This changes the color of the XP Bar.
+The color of the XP Bar in battle and in monster summary.
 
 &nbsp;
 
 ### Friendship Color
 
-This changes the color of the Friendship bar.
+The color of the Friendship bar in monster summary, etc.
 
 &nbsp;
 
 ### Icon Color
 
-This changes the color of all the icons in the top left of windows and on the main hud bar.
+The color of all the icons in the top left of windows and on the main hud bar.
 
 &nbsp;
 
