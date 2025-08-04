@@ -138,67 +138,63 @@ The color of the unfilled Berry Watering progress bar sections.
 
 ### Reshiram Color
 
-The main color utilized for Reshiram.
+The main color utilized for Reshiram on the Unova login background.
 
 &nbsp;
 
 ### Reshiram Aura 
 
-The color of the aura behind Reshiram.
+The color of the aura behind Reshiram on the Unova login background.
 
 &nbsp;
 
 ### Zekrom Color
 
-The main color utilized for Zekrom.
+The main color utilized for Zekrom on the Unova login background.
 
 &nbsp;
 
 ### Zekrom Aura
 
-The color of the aura behind Zekrom.
+The color of the aura behind Zekrom on the Unova login background.
 
 &nbsp;
 
 # Encounter Tracker Colors
 
-These are the colors of your encounter counter, so be sure to chose wisely.
-
-&nbsp;
-
 ### Counter Ball Color
 
-Changes the color of the inside of the pokeball icon in the theme. Change this to the Counter Main Color to hide the icon.
+The color of the inner portion of the ball icon on the encounter tracker window.
 
 &nbsp;
 
 ### Counter Ball Outline
 
-Changes the color of the outline of the pokeball icon in the theme. Change this to the Counter Main Color to hide the icon.
+The color of the outer portion of the ball icon on the encounter tracker window.
 
 &nbsp;
 
 ### Count Min Max Button Color
 
-Changes the color of the X + - Icons for the counter.
+The color of the close, expand and minimize buttons (x + -) on the encounter tracker window.
 
 &nbsp;
 
 ### Counter Main Color
 
-This is the edge color of the counter. Same as the regular main color you want this to be where your color is found. That archetype blue is the default but feel free to tweak at will.
+The color of the accent line on the edge of the encounter tracker window.
 
 &nbsp;
 
 ### Counter Sub Color
 
-Counter Sub Color is once again a color where we cannot stress this enough... **CONTRAST IS KING** so please don't forget to keep that Counter Font high contrast.
+The color of the background of the encounter tracker window.
 
 &nbsp;
 
 ### Counter Font
 
-We wont bore you by saying it again, but just remember tweak this to change the font color ONLY for the encounter counter.
+The color of all the fonts used within the encounter tracker.
 
 &nbsp;
 
