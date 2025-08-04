@@ -200,7 +200,7 @@ The color of all the fonts used within the encounter tracker.
 
 ### Counter Font Border
 
-Tweaks the border Color of the font.
+The stroke (outline) color of all the fonts used within the encounter tracker.
 
 &nbsp;
 
