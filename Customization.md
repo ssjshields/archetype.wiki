@@ -90,13 +90,13 @@ Used in place of Red HP range.
 
 ### XP Color
 
-The color of the XP Bar in battle and in monster summary.
+The color of the XP Bar in battle and in the monster summary window.
 
 &nbsp;
 
 ### Friendship Color
 
-The color of the Friendship bar in monster summary, etc.
+The color of the Friendship bar in the monster summary window, etc.
 
 &nbsp;
 
