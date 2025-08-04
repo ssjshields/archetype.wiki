@@ -172,12 +172,13 @@ The color of the aura behind Zekrom on the Unova login background.
 
 &nbsp;
 
-# Encounter Tracker Colors
+## Encounter Tracker Colors
 
 The colors utilized for all parts of the in-game Encounter Tracker.
 
 > [!NOTE] 
 You must have beaten the Elite Four in one single region at least once to unlock the Encounter Tracker.
+
 &nbsp;
 
 ### Counter Ball Color
@@ -230,19 +231,28 @@ The stroke (outline) color of all the fonts used within the encounter tracker.
 
 ## Login Screen Background
 
-Allows you to swap between login screens to customize your archetype experience.
+Choose between 3 different login screen backgrounds.
+
+`Unova`
+img goes here
+
+`Allstars`
+img goes here
+
+`Default`
+The default PokeMMO login screen background.
 
 &nbsp;
 
 ## Cursor
 
-Allows you to chose between 4 mouse cursors.
+Choose between 4 mouse cursor styles.
 
 &nbsp;
 
 ## Theme Shape 
 
-Allows you to toggle between rounded and sharp edges on the theme.
+Toggle between rounded and sharp window/button edges.
 
 &nbsp;
 
