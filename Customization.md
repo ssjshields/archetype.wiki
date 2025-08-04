@@ -5,9 +5,15 @@ These files can be opened with any [text editor](https://notepad-plus-plus.org/d
 
 # Choose Your Colors
 
-`CHOOSE_YOUR_COLORS.xml` - Modify hex color values to personalize your theme.
+<img width="675" height="301" alt="image" src="https://github.com/user-attachments/assets/ffdfb4cf-80e5-411a-86a3-60424bac08f9" />
 
-## Main Theme
+`CHOOSE_YOUR_COLORS.xml`
+
+Modify hex color values to personalize your theme.
+
+&nbsp;
+
+## Main Theme Colors
 
 <img width="1015" height="255" alt="CHOOSE_YOUR_COLORS_GUIDE" src="https://github.com/user-attachments/assets/2053f29e-974d-446a-a708-96afc459f83f" />
 
@@ -98,10 +104,6 @@ The color of all the icons in the top left of windows and on the main hud bar.
 
 ## Berry Watering Colors
 
-The color of the Berry Watering progress bar.
-
-&nbsp;
-
 ### Water Background
 
 The background color of the Berry Watering progress bar.
@@ -134,35 +136,31 @@ The color of the unfilled Berry Watering progress bar sections.
 
 ## Unova Login Screen
 
-This allows for customization of the login screen background.
-
-&nbsp;
-
 ### Reshiram Color
 
-This changes the main color on the Unova login screen for Reshiram.
+The main color utilized for Reshiram.
 
 &nbsp;
 
 ### Reshiram Aura 
 
-This Changes the color of the aura behind Reshiram on the Unova login Screen.
+The color of the aura behind Reshiram.
 
 &nbsp;
 
 ### Zekrom Color
 
-This changes the main color on the Unova login screen for Zekrom.
+The main color utilized for Zekrom.
 
 &nbsp;
 
 ### Zekrom Aura
 
-This Changes the color of the aura behind Zekrom on the Unova login Screen.
+The color of the aura behind Zekrom.
 
 &nbsp;
 
-## Encounter Tracker Colors
+# Encounter Tracker Colors
 
 These are the colors of your encounter counter, so be sure to chose wisely.
 
