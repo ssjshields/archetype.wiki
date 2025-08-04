@@ -1,6 +1,13 @@
 ### Is there a mobile version?
 > No, not at the moment. However, it is planned for the future.
 
+### Why can't I see the theme in-game?
+> Ensure you followed the installation instructions exactly as they are listed.
+
+> Extracting using the right-click context menu may create an additional parent folder, which will cause the theme to not show up.
+
+> Do not import the mod, it is not required and will fail.
+
 ### Why aren't my customization edits showing in-game?
 > Ensure that you are modifying the correct values, not the commented references.
 
