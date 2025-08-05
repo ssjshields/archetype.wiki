@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-Welcome to the Archetype wiki!
+<img src="https://github.com/user-attachments/assets/4b6e9ac8-f199-447e-9bc0-cc102a57c132">
 </p>
 
 &nbsp;
