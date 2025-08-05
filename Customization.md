@@ -210,7 +210,7 @@ The color of the outer portion of the ball icon on the Encounter Tracker window.
 
 &nbsp;
 
-### Count Min Max Button Color
+### Counter Min Max Button Color
 
 The color of the close, expand and minimize buttons (x + -) on the Encounter Tracker window.
 
@@ -311,6 +311,8 @@ You must have beaten the Elite Four in one single region at least once to unlock
 
 <img width="722" height="295" alt="image" src="https://github.com/user-attachments/assets/a54b52f8-5c5c-4dc7-a062-868bcc1c17f0" />
 
+&nbsp;
+
 ### Counter-Minimal-Right-Icon
 
 &nbsp;
@@ -344,6 +346,17 @@ You must have beaten the Elite Four in one single region at least once to unlock
 &nbsp;
 
 ### Counter-Vartiou
+Swap to one of [Vartiou's Custom Encounter Counters](https://forums.pokemmo.com/index.php?/topic/190149-vartious-custom-encounter-counters).
+
+You may need to adjust the [Counter Min Max Button Color](https://github.com/ssjshields/archetype/wiki/Customization#counter-min-max-button-color).
+
+[Counter Font](https://github.com/ssjshields/archetype/wiki/Customization#counter-font) and [Counter Font Border](https://github.com/ssjshields/archetype/wiki/Customization#counter-font-border) values work with Vartiou's Counters.
+
+>[!IMPORTANT]
+You must also place the "counter-theme.png" from Vartiou's zip mod `data\themes\default\res\` into Archetype's `theme\assets\jaejGI7pIp\res\counter\vartiou\`
+
+>[!WARNING]
+This will only work for static (non-animated) Encounter Trackers. Reach out on the [Archetype Discord](https://discord.com/invite/rYg7ntqQRY) for further assistance.
 
 &nbsp;
 
