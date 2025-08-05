@@ -311,6 +311,40 @@ You must have beaten the Elite Four in one single region at least once to unlock
 
 <img width="722" height="295" alt="image" src="https://github.com/user-attachments/assets/a54b52f8-5c5c-4dc7-a062-868bcc1c17f0" />
 
+### Counter-Minimal-Right-Icon
+
+&nbsp;
+
+### Counter-Minimal-Right
+
+&nbsp;
+
+### Counter-Right-Icon
+
+&nbsp;
+
+### Counter-Right
+
+&nbsp;
+
+### Counter-Minimal-Left-Icon
+
+&nbsp;
+
+### Counter-Minimal-Left
+
+&nbsp;
+
+### Counter-Left-Icon
+
+&nbsp;
+
+### Counter-Left
+
+&nbsp;
+
+### Counter-Vartiou
+
 &nbsp;
 
 # Custom Icons (Sprite Atlas)
