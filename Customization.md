@@ -13,6 +13,21 @@ These `.xml` files can be opened with any [text editor](https://notepad-plus-plu
 
 &nbsp;
 
+> [!IMPORTANT]
+Ensure that you are modifying the correct values, not the commented references.
+
+✅
+
+<img width="445" height="38" alt="image" src="https://github.com/user-attachments/assets/62ad8c14-a7c1-4b30-b481-04ba00d57843" />
+
+&nbsp;
+
+❌
+
+<img width="583" height="36" alt="image" src="https://github.com/user-attachments/assets/1964a29d-506b-45a0-afbc-b50aed4c5def" />
+
+&nbsp;
+
 ## Main Theme Colors
 
 The colors utilized across the entire UI.
@@ -174,51 +189,52 @@ The color of the aura behind Zekrom on the Unova login background.
 
 ## Encounter Tracker Colors
 
-The colors utilized for all parts of the in-game Encounter Tracker.
+The colors utilized for all parts of the in-game Encounter Tracker.  See [Choose Your Counter](https://github.com/ssjshields/archetype/wiki/Customization#choose-your-counter) for more information.
 
 > [!NOTE] 
 You must have beaten the Elite Four in one single region at least once to unlock the Encounter Tracker.
 
 &nbsp;
+
 ### Counter Ball Color
 
-The color of the inner portion of the ball icon on the encounter tracker window.
+The color of the inner portion of the ball icon on the Encounter Tracker window.
 
 &nbsp;
 
 ### Counter Ball Outline
 
-The color of the outer portion of the ball icon on the encounter tracker window.
+The color of the outer portion of the ball icon on the Encounter Tracker window.
 
 &nbsp;
 
 ### Count Min Max Button Color
 
-The color of the close, expand and minimize buttons (x + -) on the encounter tracker window.
+The color of the close, expand and minimize buttons (x + -) on the Encounter Tracker window.
 
 &nbsp;
 
 ### Counter Main Color
 
-The color of the accent line on the edge of the encounter tracker window.
+The color of the accent line on the edge of the Encounter Tracker window.
 
 &nbsp;
 
 ### Counter Sub Color
 
-The color of the background of the encounter tracker window.
+The color of the background of the Encounter Tracker window.
 
 &nbsp;
 
 ### Counter Font
 
-The color of all the fonts used within the encounter tracker.
+The color of all the fonts used within the Encounter Tracker.
 
 &nbsp;
 
 ### Counter Font Border
 
-The stroke (outline) color of all the fonts used within the encounter tracker.
+The stroke (outline) color of all the fonts used within the Encounter Tracker.
 
 &nbsp;
 
@@ -226,12 +242,22 @@ The stroke (outline) color of all the fonts used within the encounter tracker.
 
 `CHOOSE_YOUR_LOOK.xml`
 
-Modify simple conditional flags to personalize your theme, such as different login screen backgrounds, window styles and cursors.
+Modify simple file paths to personalize your theme, such as different login screen backgrounds, window styles and cursors.
 
 > [!TIP]
 These `.xml` files can be opened with any [text editor](https://notepad-plus-plus.org/downloads/)- additional instructions are commented inside these files.
 
 <img width="678" height="297" alt="image" src="https://github.com/user-attachments/assets/47eb64ca-aa40-40d1-b44c-99611d991d7b" />
+
+&nbsp;
+
+> [!IMPORTANT]
+Ensure that you are modifying the correct values, not the commented references.
+
+<img width="322" height="135" alt="image" src="https://github.com/user-attachments/assets/e980e2fb-37d9-46fa-a9cc-d66418159362" />
+
+
+<img width="312" height="133" alt="image" src="https://github.com/user-attachments/assets/a4c52221-fd0a-40b2-9315-ade74dc3f2e5" />
 
 &nbsp;
 
@@ -271,7 +297,7 @@ Swap between different text bubble styles.
 # Choose Your Counter
 `CHOOSE_YOUR_COUNTER.xml`
 
-Swap between different Encounter Tracker styles.
+Modify simple file paths to swap between different Encounter Tracker styles.  See [Counter Colors](https://github.com/ssjshields/archetype/wiki/Customization#counter-colors) for more information.
 
 > [!TIP]
 These `.xml` files can be opened with any [text editor](https://notepad-plus-plus.org/downloads/)- additional instructions are commented inside these files.
