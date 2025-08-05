@@ -189,7 +189,9 @@ The color of the aura behind Zekrom on the Unova login background.
 
 ## Encounter Tracker Colors
 
-The colors utilized for all parts of the in-game Encounter Tracker.  See [Choose Your Counter](https://github.com/ssjshields/archetype/wiki/Customization#choose-your-counter) for more information.
+The colors utilized for all parts of the in-game Encounter Tracker. 
+
+See [Choose Your Counter](https://github.com/ssjshields/archetype/wiki/Customization#choose-your-counter) for more information.
 
 > [!NOTE] 
 You must have beaten the Elite Four in one single region at least once to unlock the Encounter Tracker.
@@ -242,7 +244,7 @@ The stroke (outline) color of all the fonts used within the Encounter Tracker.
 
 `CHOOSE_YOUR_LOOK.xml`
 
-Modify simple file paths to personalize your theme, such as different login screen backgrounds, window styles and cursors.
+Modify file paths to personalize your theme, such as different login screen backgrounds, window styles and cursors.
 
 > [!TIP]
 These `.xml` files can be opened with any [text editor](https://notepad-plus-plus.org/downloads/)- additional instructions are commented inside these files.
@@ -297,7 +299,9 @@ Swap between different text bubble styles.
 # Choose Your Counter
 `CHOOSE_YOUR_COUNTER.xml`
 
-Modify simple file paths to swap between different Encounter Tracker styles.  See [Counter Colors](https://github.com/ssjshields/archetype/wiki/Customization#counter-colors) for more information.
+Modify file paths to swap between different Encounter Tracker styles. 
+
+See [Counter Colors](https://github.com/ssjshields/archetype/wiki/Customization#counter-colors) for more information.
 
 > [!TIP]
 These `.xml` files can be opened with any [text editor](https://notepad-plus-plus.org/downloads/)- additional instructions are commented inside these files.
@@ -312,7 +316,7 @@ You must have beaten the Elite Four in one single region at least once to unlock
 # Custom Icons (Sprite Atlas)
 `info.xml`
 
-Modify simple conditional flags to swap between different custom move sets, monster types, system icons, etc.
+Modify file paths to swap between different custom move sets, monster types, system icons, etc.
 
 <img width="648" height="291" alt="image" src="https://github.com/user-attachments/assets/f0aa6f1f-8dba-4470-858d-2514f322346d" />
 
