@@ -350,7 +350,7 @@ Swap to one of [Vartiou's Custom Encounter Counters](https://forums.pokemmo.com/
 
 You may need to adjust the [Counter Min Max Button Color](https://github.com/ssjshields/archetype/wiki/Customization#counter-min-max-button-color).
 
-[Counter Font](https://github.com/ssjshields/archetype/wiki/Customization#counter-font) and [Counter Font Border](https://github.com/ssjshields/archetype/wiki/Customization#counter-font-border) values work with Vartiou's Counters.
+[Counter Font Color](https://github.com/ssjshields/archetype/wiki/Customization#counter-font) and [Counter Font Border Color](https://github.com/ssjshields/archetype/wiki/Customization#counter-font-border) values work with Vartiou's Counters.
 
 >[!IMPORTANT]
 You must also place the "counter-theme.png" from Vartiou's zip mod `data\themes\default\res\` into Archetype's `theme\assets\jaejGI7pIp\res\counter\vartiou\`
